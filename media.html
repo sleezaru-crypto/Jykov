@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Маршал Жуков — фото и видео</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Галерея изображений и подборка видео о Георгии Жукове.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <div class="nav-left">
+        <div class="brand">Маршал Жуков</div>
+        <div class="muted">Фото и видео</div>
+      </div>
+      <div class="links">
+        <a href="index.html">Главная</a>
+        <a href="biography.html">Биография</a>
+        <a href="gomel.html">Освобождение Гомеля</a>
+        <a href="media.html">Фото и видео</a>
+      </div>
+      <button id="toggleTheme" class="theme-toggle">Тема</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content container">
+      <h1>Галерея</h1>
+      <p>Изображения и документальные видео о маршале Победы.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section reveal">
+      <div class="card">
+        <div class="kicker">Фотографии</div>
+        <h3>Портреты и исторические кадры</h3>
+        <div class="gallery">
+          <figure>
+            <img src="https://history.sgu.ru/img/x1-korinpd.jpg"
+                 alt="Портрет Георгия Жукова, 1945"
+                 data-full="assets/images/zhukov-portrait.jpg">
+            <figcaption class="muted">Портрет Г. К. Жукова, П. И. Котов, 1945. Виртуальный Русский музей.</figcaption>
+          </figure>
+          <!-- Место под дополнительные изображения: добавьте файлы в assets/images -->
+          <figure>
+            <img src="https://img51994.vremya.tv/img/2016-11-21/fmt_96_24_zhukov.jpg" alt="Жуков на параде"
+                 data-full="assets/images/zhukov-2.jpg">
+            <figcaption class="muted">Жуков на торжественном мероприятии</figcaption>
+          </figure>
+          <figure>
+            <img src="https://history.ru/images/biographies/61/rXg2o30T96urw7vcwlQyS9mIIJTeUMtjqO2ezVFv1762766649.jpg" alt="Жуков в форме"
+                 data-full="assets/images/zhukov-3.jpg">
+            <figcaption class="muted">Жуков парадной форме</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button id="lightboxClose" class="close" aria-label="Закрыть">Закрыть</button>
+      <img id="lightboxImg" src="" alt="Просмотр изображения">
+    </div>
+
+    <section class="section grid reveal">
+      <div class="card" style="grid-column: span 6;">
+        <div class="kicker">Видео</div>
+        <h3>Жуков: Сталинград</h3>
+        <div class="muted">Тематика — решение и приказы первых минут, редкие факты.</div>
+        <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;border:1px solid rgba(255,255,255,.1);">
+          <iframe src="https://www.youtube.com/embed/AOABZi8rHPI"
+                  title="Жуков: битва за Сталинград!"
+                  style="position:absolute;top:0;left:0;width:100%;height:100%;"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="card" style="grid-column: span 6;">
+        <div class="kicker">Видео</div>
+        <h3>Документальный фильм</h3>
+        <div class="muted">«До и после Победы»: биография и пять главных сражений.</div>
+        <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;border:1px solid rgba(255,255,255,.1);">
+          <!-- Пример встраивания: замените на прямую ссылку на YouTube, если доступно -->
+          <iframe src="https://www.youtube.com/embed/g-xJKZlbURQ?si=a00DLx0oaDfIKEgS"
+                  title="Маршал Жуков. До и после Победы"
+                  style="position:absolute;top:0;left:0;width:100%;height:100%;"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="card">
+        <div class="kicker">Видео</div>
+        <h3>Судьба Маршала Победы</h3>
+        <div class="muted">Обзор биографии и ключевых решений в формате лекции.</div>
+        <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;border:1px solid rgba(255,255,255,.1);">
+          <iframe src="https://www.youtube.com/embed/7xgqRV8WtPE?si=fTRCxc1RMUEklg0J"
+                  title="Жуков. Судьба Маршала Победы"
+                  style="position:absolute;top:0;left:0;width:100%;height:100%;"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Спасибо за внимание!</footer>
+</body>
+</html>
